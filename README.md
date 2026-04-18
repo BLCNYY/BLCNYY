@@ -1,1 +1,7 @@
-[![Typing SVG](https://readme-typing-svg.herokuapp.com?font=Fira+Code&pause=500&color=319B02&width=435&lines=Wake+up%2C+Neo.;The+world+of+open-source+has+begun.;This+is+BLCNYY's+GitHub+profile.;He+doesn't+use+GitHub+much%2C+for+now.;Eight+Zero+Zero+Eight+Five...)](https://git.io/typing-svg)
+<!-- blcnyy-terminal-exclude:start -->
+Run `npx blcnyy` to view this inside your Terminal.
+<!-- blcnyy-terminal-exclude:end -->
+
+# WIP
+
+Working on a new README...
