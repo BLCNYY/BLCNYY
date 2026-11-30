@@ -16,7 +16,7 @@ I build apps and tools with AI. Based in Istanbul.
 
 ## Projects
 
-- **[Purrloader](https://github.com/BLCNYY/Purrloader)** — Video and audio downloads for Mac, Windows, and Linux.
+- **[Purrloader](https://github.com/BLCNYY/Purrloader)** — Bloat-free, minimalistic video and audio downloads for Mac, Windows, and Linux.
 - **[AFMGUI](https://github.com/BLCNYY/AFMGUI)** — A chat app for Apple's Foundation Models, running on your Mac.
 - [minecraft-skin-maker](https://github.com/BLCNYY/minecraft-skin-maker) — Making Minecraft skins with AI, for fun.
 - **[SalahNow-CLI](https://github.com/BLCNYY/SalahNow-CLI)** — Prayer times in your terminal.
