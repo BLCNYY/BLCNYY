@@ -24,7 +24,7 @@ I build apps and tools with AI. Based in Istanbul.
 
 ## Contributions
 
-- **[FinnOS](https://github.com/Finn-Technologies/FinnOS)** · A desktop Linux OS built from scratch, with its own bootloader, Wayland compositor and app SDK. I made the shell's app search actually work (typing used to do nothing), added a one-command dev VM for Apple Silicon Macs, and fixed the CI build that was failing on every push.
+- **[FinnOS](https://github.com/Finn-Technologies/FinnOS)** · A desktop Linux OS with its own bootloader, Wayland compositor and app SDK. I’m one of its main contributors, working on the desktop shell, built-in apps, input and accessibility. I also build tools for developing and testing FinnOS on Apple Silicon.
 - **[Hugeicons UI for Raycast](https://github.com/raycast/extensions/tree/main/extensions/hugeicons-ui)** · Search, preview and copy Hugeicons icons right from Raycast. I added bookmarks and folders, icon colors and styles, and Pro access with an API key.
 
 I share tech and AI content in Turkish on [Instagram](https://www.instagram.com/blcnyy/) and [YouTube](https://www.youtube.com/@BLCNYY).
